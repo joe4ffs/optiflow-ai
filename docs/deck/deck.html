@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>OptiFlow AI · Round 1 pitch deck</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Bengali:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: 1280px 720px; margin: 0; }
+  :root { --ink:#161b26; --muted:#5a6373; --line:#e2e5ea; --accent:#2346c6; --soft:#e9eefc; --ok:#1a7f45; --warn:#a8650a; --bad:#c0352b; --ph:#fff1cf; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #888; font-family: Inter, "Noto Sans Bengali", sans-serif; color: var(--ink); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .slide { width: 1280px; height: 720px; background: #fff; margin: 20px auto; position: relative; overflow: hidden; padding: 56px 72px 64px; page-break-after: always; break-after: page; display: flex; flex-direction: column; }
+  @media print { body { background: #fff; } .slide { margin: 0; } }
+  .kicker { font-size: 15px; font-weight: 700; color: var(--accent); letter-spacing: .02em; margin-bottom: 10px; }
+  h1 { font-size: 44px; line-height: 1.12; margin: 0 0 22px; letter-spacing: -.02em; font-weight: 800; }
+  h2 { font-size: 22px; margin: 0 0 10px; }
+  p, li { font-size: 21px; line-height: 1.45; margin: 0; }
+  ul { margin: 0; padding-left: 24px; display: grid; gap: 10px; }
+  .muted { color: var(--muted); }
+  .foot { position: absolute; left: 72px; right: 72px; bottom: 22px; display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 10px; }
+  .ph { background: var(--ph); border: 1px dashed #d9b25d; color: #6b4708; padding: 2px 8px; border-radius: 6px; font-weight: 600; font-size: .9em; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; flex: 1; }
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .card { border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px; background: #fbfbfd; }
+  .big { font-size: 46px; font-weight: 800; letter-spacing: -.02em; color: var(--accent); line-height: 1; }
+  .src { font-size: 12.5px; color: var(--muted); margin-top: 6px; }
+  .shot { width: 100%; border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 6px 18px rgba(16,24,40,.12); display: block; }
+  .label { display: inline-block; font-size: 13px; font-weight: 700; padding: 3px 10px; border-radius: 99px; background: var(--ph); color: #6b4708; }
+  table { border-collapse: collapse; width: 100%; font-size: 18px; }
+  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 14px; color: var(--muted); font-weight: 600; }
+  .brandrow { display: flex; justify-content: space-between; align-items: center; margin-bottom: 26px; }
+  .logo { display: flex; align-items: center; gap: 12px; font-size: 26px; font-weight: 700; }
+  .logo b { color: var(--accent); }
+  .team { font-size: 16px; color: var(--muted); text-align: right; }
+  .flow { display: grid; grid-template-columns: 1fr 34px 1fr 34px 1fr 34px 1fr; align-items: stretch; gap: 8px; }
+  .flow .arrow { display: grid; place-items: center; font-size: 26px; color: var(--muted); }
+  .box { border: 2px solid var(--line); border-radius: 14px; padding: 16px; font-size: 17px; line-height: 1.4; }
+  .box h3 { margin: 0 0 6px; font-size: 19px; }
+  .box.planned { border-style: dashed; border-color: #9fb0e8; background: var(--soft); }
+  .box.built { border-color: var(--ok); background: #f1faf4; }
+  .tag { font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 99px; display: inline-block; margin-bottom: 8px; }
+  .tag.p { background: #fff; color: var(--accent); border: 1px solid #9fb0e8; } .tag.b { background: var(--ok); color: #fff; }
+  .road { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; margin-top: 10px; }
+  .road div { border-top: 4px solid var(--accent); padding: 14px 16px 0 0; font-size: 17px; }
+  .road b { display: block; font-size: 15px; color: var(--accent); margin-bottom: 4px; }
+  .road .now { border-color: var(--ok); } .road .now b { color: var(--ok); }
+  .quote { border-left: 4px solid var(--accent); padding: 10px 16px; font-size: 20px; font-style: italic; background: #fbfbfd; }
+</style>
+</head>
+<body>
+
+<!-- 1. PROBLEM -->
+<section class="slide">
+  <div class="brandrow">
+    <div class="logo"><svg width="40" height="40" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#2346C6"/><rect x="7" y="8" width="12" height="4" rx="2" fill="#fff"/><rect x="11" y="14" width="14" height="4" rx="2" fill="#fff" opacity=".85"/><rect x="7" y="20" width="9" height="4" rx="2" fill="#fff" opacity=".7"/><circle cx="22" cy="22" r="2.5" fill="#F5B83D"/></svg>OptiFlow <b>AI</b></div>
+    <div class="team">Team <span class="ph">[TEAM NAME]</span> · <span class="ph">[UNIVERSITY]</span><br>Aethermind 2026 · Category 2.5 Industry and Enterprise Automation</div>
+  </div>
+  <div class="kicker">THE PROBLEM</div>
+  <h1 style="font-size:40px">Small garment subcontractors plan every day by hand, and one broken machine can make an order ship late.</h1>
+  <div class="grid2">
+    <ul>
+      <li><b>User:</b> the production supervisor of a small subcontractor unit (≈50–200 machines <span class="ph">[confirm]</span>).</li>
+      <li>Which order first, which line, which worker? Decided on paper, Excel or WhatsApp.</li>
+      <li>Machine breaks, fabric is late, rush order arrives → the plan collapses.</li>
+      <li>Late orders cost penalties, air freight, overtime and buyers. Cost of one late order: <span class="ph">[PLACEHOLDER: from interviews]</span></li>
+    </ul>
+    <div style="display:grid;gap:14px;align-content:start">
+      <div class="quote"><span class="ph">[PLACEHOLDER: real interview quote 1, role + area]</span></div>
+      <div class="quote"><span class="ph">[PLACEHOLDER: real interview quote 2, or delete]</span></div>
+      <p class="muted" style="font-size:16px">Interviews: <span class="ph">[N]</span> · Survey responses: <span class="ph">[N]</span></p>
+    </div>
+  </div>
+  <div class="foot"><span>OptiFlow AI · Round 1</span><span>1 / 7</span></div>
+</section>
+
+<!-- 2. MARKET -->
+<section class="slide">
+  <div class="kicker">MARKET & ALTERNATIVES</div>
+  <h1>A large sector, and its smallest units have no planning tool</h1>
+  <div class="grid3" style="margin-bottom:22px">
+    <div class="card"><div class="big">US$39.34 bn</div><p style="font-size:17px;margin-top:8px">RMG exports in FY2024-25: <b>81.49%</b> of Bangladesh's merchandise exports</p><div class="src">EPB data via The Financial Express, 2 Jul 2025 [S1, S2]</div></div>
+    <div class="card"><div class="big">&gt;1/3</div><p style="font-size:17px;margin-top:8px">of garment facilities mapped by BRAC University were subcontractors, most outside any industry association</p><div class="src">NYU Stern CBHR, 2017 [S4]</div></div>
+    <div class="card"><div class="big" style="font-size:30px;line-height:1.2">Segment</div><p style="font-size:17px;margin-top:8px">Small subcontractor units sewing for exporters. Count & size in target districts: <span class="ph">[PLACEHOLDER]</span></p><div class="src">Bottom-up sizing method in docs/problem-and-market.md</div></div>
+  </div>
+  <table>
+    <tr><th>Today they use</th><th>The gap</th></tr>
+    <tr><td>Paper / notebook</td><td>No help when the plan breaks; urgent orders noticed late</td></tr>
+    <tr><td>Excel</td><td>Records the plan; does not make or repair it</td></tr>
+    <tr><td>WhatsApp groups</td><td>Messages, not a plan; nothing checks deadlines or capacity</td></tr>
+    <tr><td>ERP / big-factory software</td><td>Costly, long setup, English-first, built for large exporters <span class="ph">[name + verify]</span></td></tr>
+  </table>
+  <div class="foot"><span>Sources: docs/sources.md · Interviews <span class="ph">[N]</span>, survey <span class="ph">[N]</span></span><span>2 / 7</span></div>
+</section>
+
+<!-- 3. SOLUTION -->
+<section class="slide">
+  <div class="kicker">THE SOLUTION</div>
+  <h1 style="margin-bottom:14px">Plan → Disrupt → Replan, in Bangla, on a phone</h1>
+  <p style="margin-bottom:18px"><b>Excel records the plan. OptiFlow makes it and repairs it.</b> <span class="label">Mockup · sample data</span></p>
+  <div class="grid3" style="flex:1;align-items:start">
+    <div><h2>1 · Plan</h2><img class="shot" src="../screenshots/plan.png" alt="Plan board"><p style="font-size:16px;margin-top:10px">Who does what, on which machine, when, and why.</p></div>
+    <div><h2>2 · Disrupt</h2><img class="shot" src="../screenshots/disruption.png" alt="Disruption"><p style="font-size:16px;margin-top:10px">“Sewing Line A is down.” Two taps.</p></div>
+    <div><h2>3 · Replan</h2><img class="shot" src="../screenshots/replan.png" alt="Replan"><p style="font-size:16px;margin-top:10px">Work moved, tight deadlines protected, one order flagged at risk with a fix. Supervisor accepts or overrides.</p></div>
+  </div>
+  <div class="foot"><span>Live mockup: <span class="ph">[MOCKUP URL]</span></span><span>3 / 7</span></div>
+</section>
+
+<!-- 4. HOW IT WORKS -->
+<section class="slide">
+  <div class="kicker">HOW IT WORKS & TECHNOLOGY</div>
+  <h1 style="margin-bottom:18px">Prediction + optimization, with a feedback loop</h1>
+  <div class="flow">
+    <div class="box"><h3>Inputs</h3>Orders, deadlines, fabric dates, machines, worker skills. Excel/CSV upload.</div>
+    <div class="arrow">→</div>
+    <div class="box planned"><span class="tag p">BUILD PHASE</span><h3>Prediction model</h3>Job duration & delay risk, with ranges and confidence</div>
+    <div class="arrow">→</div>
+    <div class="box planned"><span class="tag p">BUILD PHASE</span><h3>Optimizer</h3>Constraint programming (OR-Tools CP-SAT): assignment + schedule; replans after disruptions</div>
+    <div class="arrow">→</div>
+    <div class="box built"><span class="tag b">MOCKUP BUILT</span><h3>Board</h3>Plan, risk flags, “why”, accept / override. Bangla + English</div>
+  </div>
+  <p style="text-align:center;margin:12px 0 18px;font-size:17px" class="muted">↺ Feedback loop: actual vs predicted times improve the model</p>
+  <div class="grid2" style="gap:28px">
+    <ul style="gap:6px">
+      <li style="font-size:18px"><b>The AI:</b> a duration & delay-risk model, not just an optimizer and not just an LLM.</li>
+      <li style="font-size:18px"><b>Data:</b> starts on synthetic job history; learns from each factory's uploaded CSV/Excel.</li>
+      <li style="font-size:18px"><b>LLM (optional):</b> only for Bangla commands and explanations.</li>
+    </ul>
+    <ul style="gap:6px">
+      <li style="font-size:18px"><b>Built now:</b> static mockup + docs (Round 1 rules).</li>
+      <li style="font-size:18px"><b>Dec 11–20:</b> model, optimizer, backend, CSV import.</li>
+      <li style="font-size:18px"><b>Non-goals:</b> no ERP, no IoT, no worker ranking. Supervisor decides.</li>
+    </ul>
+  </div>
+  <div class="foot"><span>Planned architecture: docs/architecture-planned.md</span><span>4 / 7</span></div>
+</section>
+
+<!-- 5. BUSINESS MODEL -->
+<section class="slide">
+  <div class="kicker">BUSINESS MODEL</div>
+  <h1>The owner pays per production line, and one avoided late order should cover it</h1>
+  <div class="grid2">
+    <div style="display:grid;gap:16px;align-content:start">
+      <div class="card"><h2>Who pays / what</h2><p style="font-size:19px">Factory owner · monthly subscription <b>per production line</b>, tiered (Starter / Growth / Multi-factory)</p></div>
+      <div class="card"><h2>Price</h2><p style="font-size:19px"><span class="ph">[PLACEHOLDER: BDT per line per month, from interviews]</span></p></div>
+      <div class="card"><h2>Channels</h2><p style="font-size:19px">Direct visits · factory-to-factory referral · industry associations · Bangla video tutorials</p></div>
+    </div>
+    <div style="display:grid;gap:16px;align-content:start">
+      <div class="card"><h2>ROI logic</h2><p style="font-size:19px">Value / month ≈ late orders avoided × cost of a late order <span class="ph">[PH]</span> + overtime hours saved × cost per hour <span class="ph">[PH]</span></p></div>
+      <div class="card"><h2>Costs</h2><p style="font-size:19px">Cloud hosting, optional LLM usage (capped), onboarding visit, Bangla support. Amounts: <span class="ph">[PLACEHOLDER]</span></p></div>
+      <div class="card"><h2>Pilot</h2><p style="font-size:19px">Free pilot with 1–2 factories; measure before/after</p></div>
+    </div>
+  </div>
+  <div class="foot"><span>No invented prices: all figures confirmed with factories first</span><span>5 / 7</span></div>
+</section>
+
+<!-- 6. SCALE -->
+<section class="slide">
+  <div class="kicker">SCALE & PLAN</div>
+  <h1>Start with garment subcontractors, then reuse the engine across sectors</h1>
+  <div class="grid3" style="margin-bottom:34px">
+    <div class="card"><h2>Sector templates</h2><p style="font-size:19px">Garments → footwear, textile, packaging: same engine, different stages and machines</p></div>
+    <div class="card"><h2>Multi-factory</h2><p style="font-size:19px">One owner, several units; per-factory data separation from day one</p></div>
+    <div class="card"><h2>Easy start</h2><p style="font-size:19px">Bangla-first onboarding, Excel templates, phone-first UI</p></div>
+  </div>
+  <div class="road">
+    <div class="now"><b>Now · Round 1</b>Static mockup, research, interviews</div>
+    <div><b>Dec 11–20 · Build</b>Prediction model, optimizer, CSV import, backend</div>
+    <div><b>Next · Pilot</b>1–2 factories; measure late orders, idle hours, overtime</div>
+    <div><b>Then · Launch</b>Paid tiers, referrals, associations</div>
+  </div>
+  <div class="foot"><span>OptiFlow AI · Round 1</span><span>6 / 7</span></div>
+</section>
+
+<!-- 7. SDG -->
+<section class="slide">
+  <div class="kicker">SDG & IMPACT</div>
+  <h1>More output on time from the same machines and people</h1>
+  <div class="grid2" style="flex:none;margin-bottom:24px">
+    <div class="card"><h2>SDG 8.2</h2><p style="font-size:18px">“Achieve higher levels of economic productivity through diversification, technological upgrading and innovation, including through a focus on high-value added and labour-intensive sectors”</p><div class="src">[S5] sdgs.un.org/goals/goal8</div></div>
+    <div class="card"><h2>SDG 9.4</h2><p style="font-size:18px">“…retrofit industries to make them sustainable, with increased resource-use efficiency…”</p><div class="src">[S6] sdgs.un.org/goals/goal9</div></div>
+  </div>
+  <table>
+    <tr><th>Pilot indicator</th><th>Baseline</th><th>Target</th></tr>
+    <tr><td>Late-order rate</td><td><span class="ph">measured in pilot</span></td><td><span class="ph">set after baseline</span></td></tr>
+    <tr><td>Machine idle hours / week</td><td><span class="ph">measured in pilot</span></td><td><span class="ph">set after baseline</span></td></tr>
+    <tr><td>Overtime hours / week</td><td><span class="ph">measured in pilot</span></td><td><span class="ph">set after baseline</span></td></tr>
+    <tr><td>Workload balance (max − min worker hours)</td><td><span class="ph">measured in pilot</span></td><td><span class="ph">set after baseline</span></td></tr>
+  </table>
+  <div class="foot"><span>Mockup numbers are an illustrative sample scenario, not measured results · Repo: <span class="ph">[GITHUB URL]</span></span><span>7 / 7</span></div>
+</section>
+
+</body>
+</html>
