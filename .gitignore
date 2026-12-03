@@ -1,0 +1,16 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Local tooling output
+node_modules/
+*.log
+.env
+.env.*
+
+# Local scratch (deck renders are committed explicitly from docs/deck/)
+tmp/

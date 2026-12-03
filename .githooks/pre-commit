@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# Runs the Round 1 compliance guard before every commit.
+bash "$(git rev-parse --show-toplevel)/scripts/check-round1-compliance.sh" || {
+  echo "Commit blocked by the Round 1 compliance check."
+  exit 1
+}
