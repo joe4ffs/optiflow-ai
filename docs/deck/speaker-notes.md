@@ -1,8 +1,8 @@
 # Speaker notes (7 slides)
 
-Replace `[TEAM NAME]` and `[UNIVERSITY]` before presenting. Say the source aloud with each statistic. Do not read numbers that are not in `docs/sources.md`.
+Team: DU_STSR, University of Dhaka. Say the source aloud with each statistic. Do not read numbers that are not in `docs/sources.md`.
 
-**1. Problem.** We are Team `[TEAM NAME]` from `[UNIVERSITY]`, and this is OptiFlow AI. In a small garment subcontractor, the supervisor plans every day on paper, Excel or WhatsApp, and when a machine breaks or fabric is late the plan collapses and orders ship late. According to a BKMEA survey reported by The Business Standard, 87 percent of 134 knitwear exporters missed shipment dates in this year's gas crisis, and nearly 60 percent had to give buyers discounts.
+**1. Problem.** We are Team DU_STSR from the University of Dhaka, and this is OptiFlow AI. In a small garment subcontractor, the supervisor plans every day on paper, Excel or WhatsApp, and when a machine breaks or fabric is late the plan collapses and orders ship late. According to a BKMEA survey reported by The Business Standard, 87 percent of 134 knitwear exporters missed shipment dates in this year's gas crisis, and nearly 60 percent had to give buyers discounts.
 
 **2. Market & alternatives.** Ready-made garments earned 39.34 billion dollars last fiscal year, about 81 percent of Bangladesh's exports, and mapping studies found that over a third of garment facilities are subcontractors, most outside the associations. In an SME Foundation journal survey of 742 Dhaka SMEs, only 7 percent used ERP, and cost and skills were the top barriers; garment planning suites are built and priced for large exporters. Our evidence comes from 21 published sources; we have not interviewed factories yet, and that is the first task of our pilot.
 

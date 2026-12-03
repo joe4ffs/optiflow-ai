@@ -1,11 +1,11 @@
 # Video pitch: script and shot list (max 3:00, aim for 2:50)
 
-Record a 1080p screen capture of the **live mockup** with a voiceover (faces optional). About 130 words per minute. Replace `[TEAM NAME]` and `[UNIVERSITY]`. Say each statistic with its source ("according to…"); all are listed in docs/sources.md. Time a read-through; trim if it runs past 2:55. Upload to YouTube as public or unlisted and test the link in an incognito window.
+Record a 1080p screen capture of the **live mockup** with a voiceover (faces optional). About 130 words per minute. Team: DU_STSR, University of Dhaka. Say each statistic with its source ("according to…"); all are listed in docs/sources.md. Time a read-through; trim if it runs past 2:55. Upload to YouTube as public or unlisted and test the link in an incognito window.
 
 ## Script
 
 ### [0:00–0:30] Introduction: team, product, problem (~65 words)
-> We're Team `[TEAM NAME]` from `[UNIVERSITY]`. This is OptiFlow, a planning tool for small garment subcontractors in Bangladesh. Supervisors plan each day on paper or WhatsApp, and when a machine breaks or fabric is late, the plan collapses. According to a BKMEA survey reported by The Business Standard, 87 percent of surveyed knitwear exporters missed shipment dates during this year's gas crisis.
+> We're Team DU_STSR from the University of Dhaka. This is OptiFlow, a planning tool for small garment subcontractors in Bangladesh. Supervisors plan each day on paper or WhatsApp, and when a machine breaks or fabric is late, the plan collapses. According to a BKMEA survey reported by The Business Standard, 87 percent of surveyed knitwear exporters missed shipment dates during this year's gas crisis.
 
 ### [0:30–2:25] How it works & tech (~240 words)
 > Here is our prototype, with a sample factory: three orders, three machines and five workers. Today the factory works orders in the order they arrived, and two of them will ship late. *(Dashboard.)*
@@ -30,7 +30,7 @@ Total ≈ 380 words.
 
 | Time | On screen | Action | Caption to add in editing |
 |---|---|---|---|
-| 0:00–0:08 | Title card: "OptiFlow AI · Team [TEAM NAME]" | — | — |
+| 0:00–0:08 | Title card: "OptiFlow AI · Team DU_STSR" | — | — |
 | 0:08–0:30 | Deck slide 1 (Problem), or a real photo of a paper plan *(only with permission)* | — | — |
 | 0:30–0:45 | Mockup **Dashboard** | Point to the "2 / 3" late tile and red Late chips | "Sample data" |
 | 0:45–0:58 | **Add order** | Scroll form, hover Upload card, click "Save and plan" | — |
