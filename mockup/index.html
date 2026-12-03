@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OptiFlow AI · Prototype mockup</title>
+  <meta name="description" content="OptiFlow AI: a Bangla-first production planner that plans and re-plans daily work for small garment subcontractors. Round 1 static prototype with sample data.">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#app" data-i18n="skip">Skip to content</a>
+
+  <div class="proto-banner" role="note">
+    <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 8v5M12 16.5v.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    <span data-i18n="banner">Prototype mockup. Sample data only. The planning engine is built during the build phase.</span>
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="#/dashboard" aria-label="OptiFlow AI home">
+      <img src="assets/icons/favicon.svg" alt="" width="28" height="28">
+      <span>OptiFlow <b>AI</b></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#/dashboard" data-route="dashboard"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg><span data-i18n="navDashboard">Dashboard</span></a>
+      <a href="#/add" data-route="add"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg><span data-i18n="navAdd">Add order</span></a>
+      <a href="#/plan" data-route="plan"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 13h5M10 17h7"/></svg><span data-i18n="navPlan">Plan board</span></a>
+      <a href="#/compare" data-route="compare"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 20V10M12 20V4M18 20v-7"/></svg><span data-i18n="navCompare">Compare</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="bn" aria-pressed="false" lang="bn">বাংলা</button>
+    </div>
+  </header>
+
+  <div id="guide" class="guide" aria-label="Demo flow"></div>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="footer">
+    <p data-i18n="footer">OptiFlow AI · Round 1 prototype for Aethermind 2026 · MIT License · All data is synthetic.</p>
+    <p class="footer-banner" data-i18n="banner">Prototype mockup. Sample data only. The planning engine is built during the build phase.</p>
+  </footer>
+
+  <div id="modal-root"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="data/scenario.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
