@@ -15,11 +15,11 @@
 
 In a small garment subcontractor unit, the production supervisor decides every day which order goes first, on which line, and with which worker, usually on paper, in Excel or over WhatsApp. When a machine breaks, fabric arrives late or a rush order comes in, the plan collapses, and the urgent order is often noticed too late. Late orders mean penalties, air freight, overtime and lost buyers.
 
-This matters at scale: ready-made garments earned US$39.34 billion in FY2024-25, 81.49% of Bangladesh's merchandise exports [S1, S2]. Mapping studies found over one third of garment facilities were subcontractors, most outside the industry associations [S3, S4]. Sources: [docs/sources.md](docs/sources.md).
+This matters at scale: ready-made garments earned US$39.34 billion in FY2024-25, 81.49% of Bangladesh's merchandise exports [S1, S2]. Mapping studies found over one third of garment facilities were subcontractors, most outside the industry associations [S3, S4]. ERP adoption is concentrated in large exporters, while small and medium factories still rely on semi-manual processes [S7]. Delays are costly: exporters report automatic buyer discounts of 5–10% for shipments 15+ days late [S14], and in a 2026 BKMEA survey 87% of 134 knitwear exporters missed shipment dates and nearly 60% gave discounts [S11].
 
 - **User:** production supervisor / planner
 - **Buyer:** factory owner
-- **Evidence from interviews:** `[PLACEHOLDER: in progress, see docs/interviews.md]`
+- **Evidence base:** 21 published sources reviewed ([docs/evidence-synthesis.md](docs/evidence-synthesis.md), citations in [docs/sources.md](docs/sources.md)). **No primary interviews or surveys were conducted before Round 1**; they are planned during the pilot ([docs/primary-research-plan.md](docs/primary-research-plan.md)).
 
 ## The solution: Plan → Disrupt → Replan
 
@@ -81,13 +81,13 @@ Pilot indicators: late-order rate, machine idle hours, overtime hours, workload 
 
 ## Business model (summary)
 
-Owner pays a monthly subscription per production line (tiered). Price range `[PLACEHOLDER: from interviews]`. Channels: direct visits, factory-to-factory referral, industry associations. See [docs/business-model.md](docs/business-model.md).
+Owner pays a monthly subscription per production line (tiered). **Hypothesis price: about US$12–25 per line per month** (Assumption, not measured; to be validated in pilot), derived as 25–50% of a published SME manufacturing-ERP price of US$49/user/month [S20]. ROI logic: at a 5% late-shipment discount [S14], preventing one late order worth ≥ US$500 a month covers one line. Channels: direct visits, factory-to-factory referral, industry associations. See [docs/business-model.md](docs/business-model.md).
 
 ## Repository
 
 ```
 mockup/                 static site (deployed): index.html, assets/, data/scenario.js
-docs/                   problem & market, sources, interviews, business model, SDG, planned architecture, deck, video script
+docs/                   evidence synthesis, sources, problem & market, primary research plan, business model, SDG, planned architecture, deck, video script
 scripts/                check-round1-compliance.sh, install-hooks.sh
 .github/workflows/      pages.yml: deploys mockup/ to GitHub Pages
 ```
@@ -110,7 +110,7 @@ bash scripts/check-round1-compliance.sh
 
 | Tool / asset | Used for | License |
 |---|---|---|
-| Claude Code (Anthropic), model Claude Opus | Helped write the mockup code (HTML/CSS/JS), the sample scenario, the compliance script, the documentation, the Bangla UI strings, the deck and the video script. All content was reviewed by the team. | Commercial tool |
+| Claude Code (Anthropic), model Claude Opus | Helped write the mockup code (HTML/CSS/JS), the sample scenario, the compliance script, the documentation, the Bangla UI strings, the deck and the video script; also used to search for and summarise published sources. Every cited figure was checked on the source page (see docs/sources.md). All content was reviewed by the team. | Commercial tool |
 | Inter (Google Fonts) | Latin UI font | SIL OFL 1.1 |
 | Noto Sans Bengali (Google Fonts) | Bangla UI font | SIL OFL 1.1 |
 | Icons | Simple inline SVG drawn for this project | MIT (this repo) |
