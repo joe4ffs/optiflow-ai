@@ -401,7 +401,7 @@
     }
     html += '<div class="cmp-grid">' + col(a, t("cmpFcfs"), t("cmpFcfsSub"), "fcfs") + col(b, t("cmpOpti"), t("cmpOptiSub"), "opti") + "</div>";
     html += '<div class="cmp-foot"><section class="card"><h2>' + esc(t("defsTitle")) + '</h2><ul class="defs"><li>' + esc(t("defLate")) + "</li><li>" + esc(t("defUtil")) + "</li><li>" + esc(t("defImb")) + "</li></ul></section>";
-    html += '<section class="card roi"><h2>' + esc(t("roiTitle")) + "</h2><p>" + esc(t("roiBody")) + "</p></section></div>";
+    html += '<section class="card roi"><h2>' + esc(t("roiTitle")) + "</h2><p>" + esc(t("roiBody")) + "</p><p class=\"fineprint\">" + ICON.info + esc(t("roiNote")) + "</p></section></div>";
     return html;
   }
   function metric(label, value, tone) {
