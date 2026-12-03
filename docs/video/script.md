@@ -1,11 +1,11 @@
 # Video pitch: script and shot list (max 3:00, aim for 2:50)
 
-Record a 1080p screen capture of the **live mockup** with a voiceover (faces optional). About 130 words per minute. Replace every `[PLACEHOLDER]`. Time a read-through; trim if it runs past 2:55. Upload to YouTube as public or unlisted and test the link in an incognito window.
+Record a 1080p screen capture of the **live mockup** with a voiceover (faces optional). About 130 words per minute. Replace `[TEAM NAME]` and `[UNIVERSITY]`. Say each statistic with its source ("according to…"); all are listed in docs/sources.md. Time a read-through; trim if it runs past 2:55. Upload to YouTube as public or unlisted and test the link in an incognito window.
 
 ## Script
 
 ### [0:00–0:30] Introduction: team, product, problem (~65 words)
-> We're Team `[TEAM NAME]` from `[UNIVERSITY]`. This is OptiFlow, a planning tool for small garment subcontractors in Bangladesh. Every day a supervisor decides which order goes first, and which line and worker does what, usually on paper or WhatsApp. When a machine breaks or fabric arrives late, the plan collapses and orders ship late. `[ONE REAL INTERVIEW QUOTE — or drop this sentence]`
+> We're Team `[TEAM NAME]` from `[UNIVERSITY]`. This is OptiFlow, a planning tool for small garment subcontractors in Bangladesh. Supervisors plan each day on paper or WhatsApp, and when a machine breaks or fabric is late, the plan collapses. According to a BKMEA survey reported by The Business Standard, 87 percent of surveyed knitwear exporters missed shipment dates during this year's gas crisis.
 
 ### [0:30–2:25] How it works & tech (~240 words)
 > Here is our prototype, with a sample factory: three orders, three machines and five workers. Today the factory works orders in the order they arrived, and two of them will ship late. *(Dashboard.)*
