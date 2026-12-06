@@ -7,7 +7,7 @@
 > Aethermind 2026 National Innovation Challenge · Category 2.5 Industry and Enterprise Automation · SDG 8.2 and 9.4
 
 **Live mockup:** https://joe4ffs.github.io/optiflow-ai/
-**Pitch deck (PDF):** [docs/deck/OptiFlow-Round1-Deck.pdf](docs/deck/OptiFlow-Round1-Deck.pdf) · **Video pitch:** https://youtu.be/lGweblyIGpk · [Video script](docs/video/script.md)
+**Pitch deck (PDF):** [docs/deck/OptiFlow-Round1-Deck.pdf](docs/deck/OptiFlow-Round1-Deck.pdf) · **Video pitch:** https://youtu.be/lGweblyIGpk ·
 
 ---
 
